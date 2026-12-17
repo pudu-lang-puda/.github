@@ -11,7 +11,3 @@ PUDA builds the AI and ML ecosystem for [Pudu](https://github.com/chrismichaelps
 ## Repositories
 
 - [core](https://github.com/pudu-lang-puda/core) — Native AI and machine learning for Pudu: tensors, compute backends, differentiation, neural networks, data, models, training, and inference.
-
-## Brand
-
-The PUDA mark is the Pudu **P** in two greens, used with or without the dark compute tile.
