@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <defs>
+    <linearGradient id="puda-bowl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5BC266"/>
+      <stop offset="1" stop-color="#3E9E4A"/>
+    </linearGradient>
+    <clipPath id="puda-stem">
+      <path d="M0 186H153V334A80 80 0 0 1 73 414H0Z"/>
+    </clipPath>
+  </defs>
+  <rect width="1280" height="320" fill="#dbe4ff"/>
+  <g opacity="0.12" transform="translate(870 10) scale(0.96)">
+    <path d="M0 100A100 100 0 0 1 100 0H300A93 93 0 0 1 300 186H0Z" fill="url(#puda-bowl)"/>
+    <g clip-path="url(#puda-stem)" fill="#DCF98C">
+      <rect x="0" y="194" width="45" height="230"/>
+      <rect x="54" y="194" width="45" height="230"/>
+      <rect x="108" y="194" width="45" height="230"/>
+    </g>
+  </g>
+</svg>
